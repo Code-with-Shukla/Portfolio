@@ -1,0 +1,454 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alkesh Shukla | Java Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">ALKESH.DEV</div>
+
+    <button class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="hire-btn">Hire Me</a></li>
+    </ul>
+</nav>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hi, I'm <span>Alkesh Shukla</span>
+            </h1>
+
+            <h2>
+    <span id="typing-text"></span>
+    <span class="typing-cursor">|</span>
+</h2>
+
+            <p class="description">
+                I build reliable applications and love solving
+                real-world problems through programming.
+                Currently learning and improving my development skills.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+                    View Projects
+                </a>
+
+                <a href="assets/resume.pdf"
+                   class="secondary-btn"
+                   download>
+                    Download Resume
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- About Section -->
+<section class="about" id="about">
+
+    <div class="section-heading">
+        <p>GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-content">
+
+            <h3>I'm Alkesh Shukla</h3>
+
+            <h4>Java Developer | Software Developer</h4>
+
+            <p>
+                I am a Computer Science and Engineering graduate
+                from Apollo Institute of Technology, Kanpur.
+
+                I am passionate about Java programming,
+                object-oriented programming and software development.
+
+                I enjoy solving problems, learning new technologies
+                and building practical applications.
+            </p>
+
+            <p>
+                My goal is to start my career as a Java Developer
+                and contribute to real-world software projects.
+            </p>
+
+            <a href="#contact" class="primary-btn">
+                Let's Connect
+            </a>
+
+        </div>
+
+        <div class="about-info">
+
+            <div class="info-card">
+                <h3>Education</h3>
+                <p>B.Tech - Computer Science and Engineering</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Institute</h3>
+                <p>Apollo Institute of Technology, Kanpur</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Primary Language</h3>
+                <p>Java</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Career Goal</h3>
+                <p>Java / Software Developer</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+
+    <div class="section-heading">
+        <p>WHAT I KNOW</p>
+        <h2>My Technical <span>Skills</span></h2>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <div class="skill-icon">☕</div>
+            <h3>Java</h3>
+            <p>Core Java, OOP, Collections, Exception Handling</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>OOP Concepts</h3>
+            <p>Inheritance, Polymorphism, Abstraction, Encapsulation</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>SQL</h3>
+            <p>Queries, Joins, Group By, Constraints</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML</h3>
+            <p>Semantic HTML and Web Page Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS</h3>
+            <p>Flexbox, Responsive Design and Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>JavaScript</h3>
+            <p>Fundamentals, Functions and DOM Basics</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🔧</div>
+            <h3>Git & GitHub</h3>
+            <p>Version Control and Repository Management</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🖥️</div>
+            <h3>Tools</h3>
+            <p>VS Code and SQL Server</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+<section class="projects" id="projects">
+
+    <div class="section-heading">
+        <p>MY RECENT WORK</p>
+        <h2>My <span>Projects</span></h2>
+        <p class="project-intro">
+            Some of the projects I have built while learning
+            software development.
+        </p>
+    </div>
+
+    <!-- Project Filters -->
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-filter="java">
+            Java
+        </button>
+
+        <button class="filter-btn" data-filter="web">
+            Web Development
+        </button>
+
+        <button class="filter-btn" data-filter="sql">
+            SQL
+        </button>
+    </div>
+
+    <!-- Project Cards -->
+    <div class="projects-container">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-category="java">
+
+            <div class="project-image">
+                <span>JAVA</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>Student Attendance Automation</h3>
+
+                <p>
+                    A student attendance management application
+                    designed to organize student attendance records.
+                </p>
+
+                <div class="project-tech">
+                    <span>Java</span>
+                    <span>OOP</span>
+                    <span>SQL</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    GitHub Repository →
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="sql">
+
+            <div class="project-image">
+                <span>SQL</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>Employee Management System</h3>
+
+                <p>
+                    A project concept for managing employee
+                    information and database records.
+                </p>
+
+                <div class="project-tech">
+                    <span>Java</span>
+                    <span>SQL</span>
+                    <span>Database</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    GitHub Repository →
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="web">
+
+            <div class="project-image">
+                <span>WEB</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>Developer Portfolio</h3>
+
+                <p>
+                    A responsive personal portfolio website
+                    showcasing my skills, projects and profile.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    GitHub Repository →
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+        <p class="contact-intro">
+            Have an opportunity or want to work together?
+            Feel free to send me a message.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+
+            <h3>Let's Connect</h3>
+
+            <p>
+                I am actively looking for Java Developer
+                and Software Developer opportunities.
+                Let's connect!
+            </p>
+
+            <div class="contact-item">
+                <span>📧</span>
+                <div>
+                    <h4>Email</h4>
+                    <a href="mailto:alkeshshkl@gmail.com">
+                        alkeshshkl@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>💻</span>
+                <div>
+                    <h4>GitHub</h4>
+                    <a href="https://github.com/Code-with-Shukla"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit My GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <span>🔗</span>
+                <div>
+                    <h4>LinkedIn</h4>
+                    <a href="https://www.linkedin.com/in/alkesh-shukla-b84813383"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Visit My LinkedIn
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm">
+
+            <div class="input-group">
+                <label for="name">Your Name</label>
+                <input type="text"
+                       id="name"
+                       placeholder="Enter your name"
+                       maxlength="80"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Your Email</label>
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email"
+                       maxlength="254"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <label for="subject">Subject</label>
+                <input type="text"
+                       id="subject"
+                       placeholder="Enter subject"
+                       maxlength="120"
+                       required>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          rows="5"
+                          maxlength="3000"
+                          placeholder="Write your message..."
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="send-btn">
+                Send Message →
+            </button>
+
+            <p id="form-status" aria-live="polite"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>© 2026 Alkesh Shukla. All Rights Reserved.</p>
+    <p>Designed and Developed by Alkesh Shukla</p>
+</footer>
+
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
